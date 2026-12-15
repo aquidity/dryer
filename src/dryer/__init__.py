@@ -1,3 +1,3 @@
 """Find structural duplicates in Clojure, Java, Go, TypeScript, Rust, Python, and Ruby."""
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
